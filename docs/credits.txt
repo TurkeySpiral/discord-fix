@@ -1,0 +1,15 @@
+TurkeySpiral — владелец текущего репозитория
+TurkeySpiral — издатель текущего Release
+TurkeySpiral — владелец сайта документации
+TurkeySpiral — стратегия general.bat
+TurkeySpiral — стратегия general (ALT).bat
+TurkeySpiral — стратегия general (ALT2).bat
+TurkeySpiral — стратегия general (ALT3).bat
+TurkeySpiral — стратегия general (ALT4).bat
+TurkeySpiral — стратегия general (ALT5).bat
+TurkeySpiral — стратегия general (ALT6).bat
+TurkeySpiral — стратегия general (ALT7).bat
+TurkeySpiral — стратегия general (ALT8).bat
+TurkeySpiral — стратегия general (ALT9).bat
+TurkeySpiral — стратегия general (ALT10).bat
+TurkeySpiral — стратегия general (ALT11).bat

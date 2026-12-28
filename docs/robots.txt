@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://turkeyspiral.github.io/discord-fix/sitemap.xml
